@@ -1,0 +1,8 @@
+.local/
+node_modules/
+AGENTS.md
+ARCHITECTURE.md
+DATA_MODEL.md
+DEVELOPMENT.md
+ROADMAP.md
+TESTING.md
